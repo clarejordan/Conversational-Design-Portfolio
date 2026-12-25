@@ -1,0 +1,30 @@
+[
+  {
+    "at": 0,
+    "kind": "draft",
+    "terms": "Studio B from six to seven tonight"
+  },
+  {
+    "at": 380,
+    "kind": "offer",
+    "id": "o1",
+    "rev": 1
+  },
+  {
+    "at": 2740,
+    "kind": "speech",
+    "turn": "t1"
+  },
+  {
+    "at": 3480,
+    "kind": "played",
+    "ref": "o1"
+  },
+  {
+    "at": 4240,
+    "kind": "final",
+    "turn": "t1",
+    "intent": "yes",
+    "text": "Yes."
+  }
+]

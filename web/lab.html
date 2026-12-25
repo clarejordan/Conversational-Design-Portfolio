@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Wait, I meant… · Conversation repair lab</title>
+<style>/*style*/</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+ <defs>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="previous" viewBox="0 0 24 24"><path d="M20 12H4m7 7-7-7 7-7"/></symbol>
+  <symbol id="playMark" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4v16l14-8z"/></symbol>
+  <symbol id="pauseMark" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4h4v16H5zm10 0h4v16h-4z"/></symbol>
+  <symbol id="flip" viewBox="0 0 24 24"><path d="M4 8h15l-4-4M20 16H5l4 4"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></symbol>
+  <symbol id="notes" viewBox="0 0 24 24"><path d="M3 5.5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6.5v14"/></symbol>
+  <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.25 9a2.85 2.85 0 1 1 4.35 2.42c-1.18.68-1.6 1.2-1.6 2.36m0 2.68v.05"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M3 5h4m3 0h11M3 12h4m3 0h11M3 19h4m3 0h11"/></symbol>
+  <symbol id="mic" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4m-3 0h6"/></symbol>
+ </defs>
+</svg>
+<div class="page">
+ <header>
+  <div class="signature">
+   <svg viewBox="0 0 56 56" aria-hidden="true" class="mark">
+    <g stroke="currentColor" stroke-width="4.6" stroke-linecap="round">
+     <path d="M4 21v4m8-11v19m8-25v31m8-23v15m8-10v4"/>
+     <path stroke="#c44727" d="M20 48v1m8-10v8m8-14v15m8-23v18m8-14v4"/>
+    </g>
+   </svg>
+   <h1>Wait, <em>I meant…</em></h1>
+  </div>
+  <p>Conversation repair lab</p>
+  <nav aria-label="Guide">
+   <button id="helpBtn" aria-label="How to play"><svg class="i"><use href="#help"/></svg> How to play</button>
+   <button id="allBtn" aria-label="All cases"><svg class="i"><use href="#list"/></svg> All cases</button>
+  </nav>
+ </header>
+ <main>
+  <article aria-labelledby="headline">
+   <div class="heading">
+    <div>
+     <div class="micro blue" id="tag"></div>
+     <h2 id="headline" tabindex="-1"></h2>
+    </div>
+    <div class="toggle" role="group" aria-label="Compare calls">
+     <button id="takeA" aria-pressed="true">Call A</button>
+     <button id="takeB" aria-pressed="false">Call B</button>
+    </div>
+   </div>
+   <div id="lines" aria-label="Script and recognition"></div>
+   <div class="machine">
+    <div id="meter" aria-hidden="true">
+     <div class="names"><div>Readback</div><div>Open turn</div></div>
+     <div id="graph"></div>
+    </div>
+    <div id="transport">
+     <button id="play"><svg class="i"><use id="symbol" href="#playMark"/></svg><span>Replay</span></button>
+     <button id="back" title="Previous event" aria-label="Previous event"><svg class="i"><use href="#previous"/></svg></button>
+     <button id="forth" title="Next event" aria-label="Next event"><svg class="i"><use href="#arrow"/></svg></button>
+     <label class="sr" for="head">Review call timing</label>
+     <input type="range" id="head" min="0" step="1" value="0">
+     <div id="time" aria-hidden="true"></div>
+    </div>
+   </div>
+   <div id="meta">
+    <span id="detail">Simulated timing · No audio</span>
+    <button id="eventBtn">Event log <svg class="i"><use href="#arrow"/></svg></button>
+   </div>
+   <div id="pairCard" class="pairCard" hidden></div>
+  </article>
+  <aside aria-label="Make a decision">
+   <div class="micro" id="counter"></div>
+   <h3 id="prompt"></h3>
+   <div id="answers" role="group" aria-labelledby="prompt"></div>
+   <div id="outcome" hidden>
+    <div id="rationale" tabindex="-1"></div>
+   </div>
+   <div id="pairMobile" class="pairCard" hidden></div>
+   <div class="navlinks">
+    <button id="next" class="primary"></button>
+    <button id="guideBtn"><svg class="i"><use href="#notes"/></svg> Guide &amp; Knolo receipt</button>
+   </div>
+  </aside>
+ </main>
+ <footer>
+  <div class="footText"><strong>Practice set</strong> <span id="score"></span></div>
+  <div id="pips" role="group" aria-label="Jump to a case"></div>
+  <div class="footerLinks"><button id="reportBtn">Your results <svg class="i"><use href="#arrow"/></svg></button></div>
+ </footer>
+</div>
+<dialog aria-labelledby="dlgTitle">
+ <div class="dhead"><div class="micro" id="dlgKicker"></div><button id="close" aria-label="Close" autofocus><svg class="i"><use href="#cross"/></svg></button></div>
+ <div class="content"><h2 id="dlgTitle"></h2><div id="body"></div></div>
+</dialog>
+<noscript>This offline practice set requires JavaScript.</noscript>
+<script>/*code*/</script>
+</body>
+</html>

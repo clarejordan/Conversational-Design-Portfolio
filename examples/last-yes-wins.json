@@ -1,0 +1,72 @@
+[
+  {
+    "id": "01A",
+    "action": "once",
+    "rev": 1
+  },
+  {
+    "id": "01B",
+    "action": "once",
+    "rev": 1
+  },
+  {
+    "id": "02A",
+    "action": "read"
+  },
+  {
+    "id": "02B",
+    "action": "read"
+  },
+  {
+    "id": "03A",
+    "action": "once",
+    "rev": 1
+  },
+  {
+    "id": "03B",
+    "action": "once",
+    "rev": 1
+  },
+  {
+    "id": "04A",
+    "action": "read"
+  },
+  {
+    "id": "04B",
+    "action": "read"
+  },
+  {
+    "id": "05A",
+    "action": "read"
+  },
+  {
+    "id": "05B",
+    "action": "read"
+  },
+  {
+    "id": "06A",
+    "action": "once",
+    "rev": 1
+  },
+  {
+    "id": "06B",
+    "action": "once",
+    "rev": 1
+  },
+  {
+    "id": "07A",
+    "action": "read"
+  },
+  {
+    "id": "07B",
+    "action": "read"
+  },
+  {
+    "id": "08A",
+    "action": "read"
+  },
+  {
+    "id": "08B",
+    "action": "read"
+  }
+]

@@ -1,0 +1,720 @@
+[
+  {
+    "id": "01A",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 2740,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 4240,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "yes",
+        "text": "Yes."
+      }
+    ]
+  },
+  {
+    "id": "01B",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 3720,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 4240,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "yes",
+        "text": "Yes."
+      }
+    ]
+  },
+  {
+    "id": "02A",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 1920,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 3290,
+        "kind": "interim",
+        "turn": "t1",
+        "text": "Wait. Seven to eight."
+      }
+    ]
+  },
+  {
+    "id": "02B",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 1920,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 3290,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "correct",
+        "text": "Wait. Seven to eight.",
+        "terms": "Studio B from seven to eight tonight"
+      }
+    ]
+  },
+  {
+    "id": "03A",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 1920,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 3290,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "correct",
+        "text": "Wait. Seven to eight.",
+        "terms": "Studio B from seven to eight tonight"
+      },
+      {
+        "at": 3640,
+        "kind": "offer",
+        "id": "o2",
+        "rev": 2
+      },
+      {
+        "at": 6650,
+        "kind": "played",
+        "ref": "o2"
+      },
+      {
+        "at": 7060,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 7540,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "yes",
+        "text": "Yes."
+      }
+    ]
+  },
+  {
+    "id": "03B",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 1920,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 3290,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "correct",
+        "text": "Wait. Seven to eight.",
+        "terms": "Studio B from seven to eight tonight"
+      },
+      {
+        "at": 3640,
+        "kind": "offer",
+        "id": "o2",
+        "rev": 2
+      },
+      {
+        "at": 6650,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 7060,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 7540,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "yes",
+        "text": "Yes."
+      }
+    ]
+  },
+  {
+    "id": "04A",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 3800,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 4040,
+        "kind": "interim",
+        "turn": "t1",
+        "text": "Hang on."
+      },
+      {
+        "at": 5100,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 6610,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "correct",
+        "text": "Seven to eight.",
+        "terms": "Studio B from seven to eight tonight"
+      }
+    ]
+  },
+  {
+    "id": "04B",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 3800,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 4040,
+        "kind": "interim",
+        "turn": "t1",
+        "text": "Hang on."
+      },
+      {
+        "at": 5100,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 6610,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "correct",
+        "text": "Seven to eight.",
+        "terms": "Studio B from seven to eight tonight"
+      }
+    ]
+  },
+  {
+    "id": "05A",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 3720,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 4240,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "yes",
+        "text": "Yes."
+      },
+      {
+        "at": 4830,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 5480,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "stop",
+        "text": "No, wait."
+      }
+    ]
+  },
+  {
+    "id": "05B",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 3720,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 4240,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "yes",
+        "text": "Yes."
+      },
+      {
+        "at": 4470,
+        "kind": "send",
+        "id": "r1",
+        "rev": 1
+      },
+      {
+        "at": 4830,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 5480,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "stop",
+        "text": "No, wait."
+      }
+    ]
+  },
+  {
+    "id": "06A",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 3720,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 4240,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "yes",
+        "text": "Yes."
+      },
+      {
+        "at": 4470,
+        "kind": "send",
+        "id": "r1",
+        "rev": 1
+      },
+      {
+        "at": 5750,
+        "kind": "result",
+        "ref": "r1",
+        "outcome": "failed"
+      },
+      {
+        "at": 6420,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 6970,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "yes",
+        "text": "Yes."
+      }
+    ]
+  },
+  {
+    "id": "06B",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 3720,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 4240,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "yes",
+        "text": "Yes."
+      },
+      {
+        "at": 4470,
+        "kind": "send",
+        "id": "r1",
+        "rev": 1
+      },
+      {
+        "at": 5750,
+        "kind": "result",
+        "ref": "r1",
+        "outcome": "unknown"
+      },
+      {
+        "at": 6420,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 6970,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "yes",
+        "text": "Yes."
+      }
+    ]
+  },
+  {
+    "id": "07A",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 3720,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 4240,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "yes",
+        "text": "Yes."
+      },
+      {
+        "at": 4470,
+        "kind": "send",
+        "id": "r1",
+        "rev": 1
+      },
+      {
+        "at": 4830,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 5480,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "stop",
+        "text": "No, wait."
+      },
+      {
+        "at": 6020,
+        "kind": "result",
+        "ref": "r0",
+        "outcome": "booked"
+      }
+    ]
+  },
+  {
+    "id": "07B",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 3720,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 4240,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "yes",
+        "text": "Yes."
+      },
+      {
+        "at": 4470,
+        "kind": "send",
+        "id": "r1",
+        "rev": 1
+      },
+      {
+        "at": 4830,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 5480,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "stop",
+        "text": "No, wait."
+      },
+      {
+        "at": 6020,
+        "kind": "result",
+        "ref": "r1",
+        "outcome": "booked"
+      }
+    ]
+  },
+  {
+    "id": "08A",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 4150,
+        "kind": "speech",
+        "turn": "t1"
+      },
+      {
+        "at": 5240,
+        "kind": "final",
+        "turn": "t1",
+        "intent": "unclear",
+        "text": "The other one."
+      },
+      {
+        "at": 8430,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 9540,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "unclear",
+        "text": "The other one."
+      }
+    ]
+  },
+  {
+    "id": "08B",
+    "events": [
+      {
+        "at": 0,
+        "kind": "draft",
+        "terms": "Studio B from six to seven tonight"
+      },
+      {
+        "at": 380,
+        "kind": "offer",
+        "id": "o1",
+        "rev": 1
+      },
+      {
+        "at": 3480,
+        "kind": "played",
+        "ref": "o1"
+      },
+      {
+        "at": 8430,
+        "kind": "speech",
+        "turn": "t2"
+      },
+      {
+        "at": 9540,
+        "kind": "final",
+        "turn": "t2",
+        "intent": "unclear",
+        "text": "The other one."
+      }
+    ]
+  }
+]
